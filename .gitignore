@@ -20,7 +20,9 @@ target/
 *.ipr
 ./mvnw
 ./mvnw.cmd
-
+/.mvn
+.mvn
+.gitattributes
 mvnw.cmd
 mvnw
 ### NetBeans ###
